@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SHOFIK-HD official website">
+  <title>SHOFIK-HD | Official Website</title>
+  <style>
+    :root{--gold:#d6ad55;--gold2:#f4d58a;--bg:#080808;--panel:#121212;--muted:#b7b0a2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:#f7f3e9;font-family:Arial,"Noto Sans Bengali",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;background:#080808ed;border-bottom:1px solid #3a2d17;z-index:10;backdrop-filter:blur(10px)}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:18px}
+    .logo{font-size:1.35rem;font-weight:900;letter-spacing:1px;color:var(--gold2)}.logo span{color:#fff}
+    .links{display:flex;gap:22px;flex-wrap:wrap;font-size:.95rem}.links a:hover{color:var(--gold2)}
+    .hero{min-height:72vh;display:grid;place-items:center;text-align:center;padding:75px 0;background:radial-gradient(ellipse at center,#30220e 0%,#100d08 38%,#080808 75%)}
+    .eyebrow{color:var(--gold2);letter-spacing:4px;font-size:.8rem;font-weight:bold}
+    h1{font-size:clamp(2.8rem,9vw,6.3rem);line-height:1.05;margin:16px 0;color:var(--gold2);text-shadow:0 5px 30px #a8792c55}
+    .hero p{max-width:650px;margin:0 auto 28px;color:#ddd2bd;font-size:1.1rem}
+    .btn{display:inline-block;padding:12px 24px;border:1px solid var(--gold);border-radius:30px;color:#090909;background:linear-gradient(135deg,var(--gold2),var(--gold));font-weight:bold;margin:5px}
+    .btn.outline{background:transparent;color:var(--gold2)}
+    section{padding:65px 0}.section-title{text-align:center;font-size:2rem;color:var(--gold2);margin:0 0 10px}
+    .sub{text-align:center;color:var(--muted);margin:0 auto 32px;max-width:650px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:linear-gradient(145deg,#171717,#0e0e0e);border:1px solid #45371f;border-radius:16px;padding:24px;text-align:center}
+    .card .symbol{font-size:2rem;color:var(--gold2)}.card h3{color:var(--gold2);margin:8px 0}.card p{color:var(--muted);font-size:.95rem}
+    .about{max-width:780px;margin:auto;text-align:center;color:#d6d0c4}
+    .contact{text-align:center;background:#100d08;border-top:1px solid #3a2d17;border-bottom:1px solid #3a2d17}
+    footer{text-align:center;padding:25px 0;color:#8f887b;font-size:.9rem}
+    @media(max-width:650px){nav{align-items:flex-start;flex-direction:column}.links{gap:12px;font-size:.88rem}.hero{min-height:65vh}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#home">SHOFIK<span>-HD</span></a>
+  <div class="links"><a href="#home">হোম</a><a href="#about">আমার সম্পর্কে</a><a href="#social">সোশ্যাল মিডিয়া</a><a href="#services">কাজ</a><a href="#contact">যোগাযোগ</a></div>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap">
+    <div class="eyebrow">WELCOME TO MY OFFICIAL WEBSITE</div>
+    <h1>SHOFIK-HD</h1>
+    <p>আমার অফিসিয়াল ওয়েবসাইটে আপনাকে স্বাগতম। এখানে পাবেন আমার সোশ্যাল মিডিয়া, ভিডিও, কনটেন্ট এবং যোগাযোগের তথ্য।</p>
+    <a class="btn" href="#social">আমার সোশ্যাল মিডিয়া</a>
+    <a class="btn outline" href="#about">আরও জানুন</a>
+  </div></section>
+  <section id="about"><div class="wrap">
+    <h2 class="section-title">আমার সম্পর্কে</h2>
+    <p class="sub">SHOFIK-HD — আমার ডিজিটাল পরিচয়ের এক ঠিকানা।</p>
+    <div class="about"><p>আমি অনলাইনে কনটেন্ট, ভিডিও এবং সোশ্যাল মিডিয়া নিয়ে কাজ করি। নতুন কিছু তৈরি করা এবং সবার সঙ্গে যুক্ত থাকাই আমার আগ্রহ।</p></div>
+  </div></section>
+  <section id="social"><div class="wrap">
+    <h2 class="section-title">সোশ্যাল মিডিয়া</h2>
+    <p class="sub">নিচের লিংকগুলোতে আপনার নিজের প্রোফাইলের ঠিকানা বসিয়ে নিন।</p>
+    <div class="grid">
+      <div class="card"><div class="symbol">▶</div><h3>YouTube</h3><p>আমার ভিডিও দেখুন</p><a class="btn outline" href="#" onclick="alert('YouTube লিংক যোগ করতে README নির্দেশনা দেখুন');return false">Visit</a></div>
+      <div class="card"><div class="symbol">♪</div><h3>TikTok</h3><p>আমার TikTok কনটেন্ট</p><a class="btn outline" href="#" onclick="alert('TikTok লিংক যোগ করতে README নির্দেশনা দেখুন');return false">Visit</a></div>
+      <div class="card"><div class="symbol">f</div><h3>Facebook</h3><p>ফেসবুকে যুক্ত থাকুন</p><a class="btn outline" href="#" onclick="alert('Facebook লিংক যোগ করতে README নির্দেশনা দেখুন');return false">Visit</a></div>
+      <div class="card"><div class="symbol">◎</div><h3>Instagram</h3><p>আমার Instagram প্রোফাইল</p><a class="btn outline" href="#" onclick="alert('Instagram লিংক যোগ করতে README নির্দেশনা দেখুন');return false">Visit</a></div>
+    </div>
+  </div></section>
+  <section id="services"><div class="wrap">
+    <h2 class="section-title">আমার কাজ</h2><p class="sub">ডিজিটাল কনটেন্ট ও অনলাইন উপস্থিতির জন্য একটি কেন্দ্রীয় জায়গা।</p>
+    <div class="grid">
+      <div class="card"><div class="symbol">✦</div><h3>ভিডিও কনটেন্ট</h3><p>নতুন ভিডিও ও সৃজনশীল কনটেন্ট।</p></div>
+      <div class="card"><div class="symbol">◇</div><h3>সোশ্যাল মিডিয়া</h3><p>বিভিন্ন সামাজিক মাধ্যমে আমার আপডেট।</p></div>
+      <div class="card"><div class="symbol">✉</div><h3>যোগাযোগ</h3><p>কাজ বা সহযোগিতার জন্য যোগাযোগ করুন।</p></div>
+    </div>
+  </div></section>
+  <section class="contact" id="contact"><div class="wrap">
+    <h2 class="section-title">যোগাযোগ</h2><p class="sub">আপনার বার্তা বা কাজের প্রস্তাব পাঠাতে আমার সোশ্যাল মিডিয়ায় যোগাযোগ করুন।</p>
+    <a class="btn" href="#social">যোগাযোগের লিংক</a>
+  </div></section>
+</main>
+<footer>© <span id="year"></span> SHOFIK-HD. All rights reserved.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
